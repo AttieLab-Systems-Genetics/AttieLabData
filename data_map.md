@@ -1,3 +1,9 @@
+---
+title: "Attie Lab Data Map"
+parent: "Data Storage"
+nav_order: 4
+---
+
 # Attie Lab Data Map
 
 Compiled 2026-10-07 from `AttieLab-Systems-Genetics/AttieLabData` (main) and
@@ -116,7 +122,7 @@ positions, sample design).
 
 | Repo | Documents | Branch | Access |
 | --- | --- | --- | --- |
-| `AttieLab-Systems-Genetics/AttieLabData` | This data map's source of truth (README, RD_Data.md, S3_Data.md) | main | public |
+| `AttieLab-Systems-Genetics/AttieLabData` | This data map's source of truth (`README.md`, `storage/researchdrive.md`, `storage/s3.md`) | main | public |
 | `AttieLab-Systems-Genetics/sysgenDO1200` | RD `mkeller3/General/main_directory` (DO1200) | main | public |
 | `AttieLab-Systems-Genetics/mkeller3Projects2` | RD `mkeller3/General/Projects2` (Keller workflows; README claims private, but repo is public) | master | public |
 | `AttieLab-Systems-Genetics/sysgenAnalysis` | R analysis package (qtl/hotspot/conserve: `analyze_*.R` + `explore_*.qmd`) | main | public |

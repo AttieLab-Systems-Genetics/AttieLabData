@@ -1,3 +1,12 @@
+---
+title: "GeDi Mouse Data"
+parent: "Projects & Apps"
+nav_order: 1
+redirect_from:
+  - /gedi.html
+  - /gedi/
+---
+
 # Sharing GeDi Mouse Data in the Age of AI
 
 [Vivek Philip](https://www.jax.org/people/vivek-philip)

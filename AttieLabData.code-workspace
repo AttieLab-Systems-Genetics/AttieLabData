@@ -1,0 +1,41 @@
+{
+  "folders": [
+    {
+      "name": "AttieLabData (Metarepo)",
+      "path": "."
+    },
+    {
+      "name": "sysgenDO1200",
+      "path": "../sysgenDO1200"
+    },
+    {
+      "name": "sysgenDO500",
+      "path": "../sysgenDO500"
+    },
+    {
+      "name": "HeurekaDO",
+      "path": "../HeurekaDO"
+    },
+    {
+      "name": "Heureka",
+      "path": "../Heureka"
+    },
+    {
+      "name": "mkeller3Projects2",
+      "path": "../mkeller3Projects2"
+    },
+    {
+      "name": "sysgenAnalysis",
+      "path": "../sysgenAnalysis"
+    },
+    {
+      "name": "founder_diet_study",
+      "path": "../founder_diet_study"
+    },
+    {
+      "name": "attielab-systems-genetics.github.io",
+      "path": "../attielab-systems-genetics.github.io"
+    }
+  ],
+  "settings": {}
+}

@@ -1,0 +1,36 @@
+---
+title: "Metarepo Roadmap"
+nav_order: 4
+---
+
+# Metarepo Roadmap
+
+`AttieLabData` is adopting the lightweight metarepo pattern described in [Metarepos & Synthetic Monorepos](https://byandell.github.io/DocumentTools/github/design/metarepo/) and demonstrated in [byandell-sysgen/FounderTools](https://github.com/byandell-sysgen/FounderTools).
+
+## Phase 1: Metarepo Foundation *(Complete)*
+
+- [x] Scaffold concise CRAFT `AGENTS.md` (`agents-craft` skill).
+- [x] Document architecture and design decisions in `chats/design.md`.
+- [x] Add `_config.yml` (Just-the-Docs, Mermaid `10.9.1`, `jekyll-relative-links`, `jekyll-redirect-from`) and `AttieLabData.code-workspace` for local sibling clones in `../`.
+
+## Phase 2: Documentation Refactor & GitHub Pages *(In Progress)*
+
+- [x] Reorganize storage, repo, project, and roadmap guides into `storage/`, `repos/`, `projects/`, and `roadmap/` with valid Just-the-Docs frontmatter.
+- [x] Keep [`data_map.md`](../data_map.md) at the repository root for raw-URL stability with `Heureka`'s `attie-data` skill while surfacing it under [Data Storage](../storage/README.md).
+- [x] Extract the data format comparison (`RDS`, `qtl2fst`, `sqlite`, `Parquet`) into [storage/formats.md](../storage/formats.md).
+- [ ] Enable GitHub Pages for `AttieLab-Systems-Genetics/AttieLabData` (`main` branch, root `/`) and link it from [attielab-systems-genetics.github.io](https://github.com/AttieLab-Systems-Genetics/attielab-systems-genetics.github.io).
+
+## Phase 3: Cross-Repo `AGENTS.md` & `attie-data` Sync
+
+- [ ] Audit/scaffold concise CRAFT `AGENTS.md` files in core local sibling repos (`sysgenDO1200`, `sysgenDO500`, `HeurekaDO`, `Heureka`, `mkeller3Projects2`, `sysgenAnalysis`, `founder_diet_study`) with reciprocal links to `AttieLabData`.
+- [ ] Formalize the refresh workflow between [`data_map.md`](../data_map.md) and `Heureka`'s `attie-data` skill.
+
+## Phase 4: App Registry, Custody & Format Alignment
+
+- [ ] Flesh out [Projects & Apps](../projects/README.md) with repository links, live deployment URLs, and manuscript citations as apps go live.
+- [ ] Align S3/FST and Parquet conventions across [Data Formats](../storage/formats.md), `founder_diet_study/DEVELOPER.md`, and [FounderTools](https://byandell-sysgen.github.io/FounderTools/).
+
+## Phase 5: Automated Governance & Synthetic Monorepo Evolution
+
+- [ ] Add automated link and Jekyll build verification (via `check-links` and optional GitHub Actions).
+- [ ] Evaluate manifest-based or meta-harness cross-repo tooling as multi-repo AI workflows mature.
