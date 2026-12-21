@@ -180,21 +180,24 @@ Following [Multi-Folder Workspaces for Metarepos](https://byandell.github.io/Doc
 - [x] Resolve open design decisions (Section 6 below).
 - [x] Add `_config.yml` (Just-the-Docs + Mermaid + exclusions) and `AttieLabData.code-workspace` (scoped to local clones in `../`).
 
-See [chats/phase2.md](phase2.md) for Phase 2 execution details.
+### Phase 2: Documentation Refactor & GitHub Pages *(Complete)*
 
-### Phase 2: Documentation Refactor & GitHub Pages
+- [x] Refactor root `.md` files into `storage/`, `repos/`, `projects/`, and `roadmap/` with valid Just-the-Docs frontmatter (`refactor-docs` skill).
+- [x] Extract the Data Formats and FST vs. Parquet comparison from `README.md` into `storage/formats.md`, keeping `README.md` focused as the metarepo home page (`permalink: /`).
+- [x] Fix existing Markdown typos in `RD_Data.md` (`mkeller3Projects2`) and `S3_Data.md` (`liver_isoforms`).
+- [x] Keep `data_map.md` at the repo root (with `parent: "Data Storage"`) and add `redirect_from:` frontmatter for moved pages.
+- [x] Enable GitHub Pages on `AttieLab-Systems-Genetics/AttieLabData` (`main` branch, root `/`) and verify structure and relative links locally.
 
-- [ ] Refactor root `.md` files into `storage/`, `repos/`, `projects/`, and `roadmap/` with valid 3-level Just-the-Docs frontmatter (`refactor-docs` skill).
-- [ ] Extract the Data Formats and FST vs. Parquet comparison from `README.md` into `storage/formats.md`, keeping `README.md` focused as the metarepo home page (`permalink: /`).
-- [ ] Fix existing Markdown typos in `RD_Data.md` (``[`mkeller3Projects2]``) and `S3_Data.md` (`` `liver_`isoforms` ``).
-- [ ] Preserve backward compatibility for inbound links (especially `Heureka`'s `attie-data` skill) via `redirect_from:` frontmatter and/or keeping `data_map.md` at the repo root.
-- [ ] Enable GitHub Pages on `AttieLab-Systems-Genetics/AttieLabData` (`main` branch, root `/`) and verify locally with `check-links` (and `bundle exec jekyll build` if available).
+See [chats/phase2.md](phase2.md) for the expanded Phase 2 log.
 
-### Phase 3: Cross-Repo `AGENTS.md` & `attie-data` Sync
+### Phase 3: Multi-Root Workspace, Org Site Link & Cross-Repo `AGENTS.md` Sync *(Next)*
 
-- [ ] Open `AttieLabData.code-workspace` to coordinate across cloned sibling repos.
-- [ ] Audit/scaffold concise CRAFT `AGENTS.md` files in core sibling repos (`sysgenDO1200`, `sysgenDO500`, `HeurekaDO`, `Heureka`, `mkeller3Projects2`, `sysgenAnalysis`, `founder_diet_study`) with reciprocal links back to `AttieLabData`.
-- [ ] Formalize the sync protocol between `AttieLabData/data_map.md` and `Heureka/Projects/Skill4AttieData` so AI agents always read one authoritative map.
+- [ ] Open `AttieLabData.code-workspace` and start a fresh multi-root workspace chat across the 9 local repositories.
+- [ ] Link `https://attielab-systems-genetics.github.io/AttieLabData/` from `../attielab-systems-genetics.github.io`.
+- [ ] Audit/scaffold concise CRAFT `AGENTS.md` files in the 8 local sibling repos with reciprocal links back to `AttieLabData`.
+- [ ] Verify and formalize the sync protocol between `AttieLabData/data_map.md` and `Heureka/Projects/Skill4AttieData` (`attie-data` skill).
+
+See [chats/phase3.md](phase3.md) for the expanded Phase 3 plan.
 
 ### Phase 4: Lab App Registry, Custody & Format Standards
 

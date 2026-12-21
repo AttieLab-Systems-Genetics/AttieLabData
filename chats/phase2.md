@@ -52,6 +52,6 @@ This log continues [chats/design.md](design.md) in a separate file (following `F
 
 ## Remaining Phase 2 Manual Steps
 
-1. Review, commit, and push these changes to `AttieLab-Systems-Genetics/AttieLabData`.
-2. In GitHub **Settings → Pages**, set **Source** to **Deploy from a branch** (`main` / `/ (root)`) so `https://attielab-systems-genetics.github.io/AttieLabData/` publishes.
-3. Add a link to `https://attielab-systems-genetics.github.io/AttieLabData/` in sibling repo `../attielab-systems-genetics.github.io`.
+1. ~~Review, commit, and push these changes to `AttieLab-Systems-Genetics/AttieLabData`.~~ *(Done)*
+2. ~~In GitHub **Settings → Pages**, set **Source** to **Deploy from a branch** (`main` / `/ (root)`) so `https://attielab-systems-genetics.github.io/AttieLabData/` publishes.~~ *(Done)*
+3. Add a link to `https://attielab-systems-genetics.github.io/AttieLabData/` in sibling repo `../attielab-systems-genetics.github.io` — moved into [chats/phase3.md](phase3.md) once the multi-root workspace is open.
