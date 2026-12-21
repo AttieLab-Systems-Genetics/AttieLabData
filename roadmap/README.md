@@ -25,7 +25,7 @@ nav_order: 4
 - [x] Audit/scaffold concise CRAFT `AGENTS.md` files in core local sibling repos (`sysgenDO1200`, `sysgenDO500`, `HeurekaDO`, `Heureka`, `mkeller3Projects2`, `sysgenAnalysis`, `founder_diet_study`, `attielab-systems-genetics.github.io`) with reciprocal links to `AttieLabData`.
 - [x] Formalize the refresh workflow between [`data_map.md`](../data_map.md) and `Heureka`'s `attie-data` skill.
 
-## Phase 4: App Registry, Custody & Format Alignment
+## Phase 4: App Registry, Custody & Format Alignment *(In Progress)*
 
 - [ ] Flesh out [Projects & Apps](../projects/README.md) with repository links, live deployment URLs, and manuscript citations as apps go live.
 - [ ] Align S3/FST and Parquet conventions across [Data Formats](../storage/formats.md), `founder_diet_study/DEVELOPER.md`, and [FounderTools](https://byandell-sysgen.github.io/FounderTools/).
