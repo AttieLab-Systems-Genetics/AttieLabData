@@ -82,3 +82,26 @@ For each local sibling repository in `AttieLabData.code-workspace`, check whethe
 - Run `check-links` across modified docs in `AttieLabData` and `attielab-systems-genetics.github.io`.
 - Stage, review, commit, and push changes **independently per repository** in Source Control (`⌃⇧G`)—or via `git -C ../<repo> status -sb`—preserving separate Git histories.
 - Record completed Phase 3 outcomes in this file (`chats/phase3.md`) and update [roadmap/README.md](../roadmap/README.md).
+
+---
+
+## Outcomes (Completed 2026-12-21)
+
+- **Multi-root workspace symlinks**: Replaced the 0-byte `../founder_diet_study` file with a symlink to `/Volumes/adattie/General/founder_diet_study` and documented all 6 required `../` symlinks in Step 1.
+- **Organization site (`../attielab-systems-genetics.github.io`)**:
+  - Updated `README.md` with prominent links to `https://attielab-systems-genetics.github.io/AttieLabData/`, `https://github.com/AttieLab-Systems-Genetics/AttieLabData`, core sibling repositories, and `byandell-sysgen/FounderTools` (16/16 external URLs verified via `check-links`).
+  - Marked Phase 2 complete in [roadmap/README.md](../roadmap/README.md) and [chats/phase2.md](phase2.md).
+- **Sibling `AGENTS.md` scaffolding (8 repos, each placed in its `.git` root; 19–23 lines, single `# H1`)**:
+  - `../sysgenDO1200/GitHub/AGENTS.md`
+  - `../sysgenDO500/GitHub/AGENTS.md`
+  - `../HeurekaDO/GitHub/AGENTS.md`
+  - `../Heureka/AGENTS.md`
+  - `../mkeller3Projects2/R scripts/AGENTS.md`
+  - `../sysgenAnalysis/AGENTS.md`
+  - `../founder_diet_study/GitHub/AGENTS.md`
+  - `../attielab-systems-genetics.github.io/AGENTS.md` *(with `nav_exclude: true`)*
+- **`data_map.md` ↔ `Heureka` (`attie-data` skill) alignment**:
+  - Updated `../Heureka/Projects/Skill4AttieData/attie-data/SKILL.md` to replace legacy `RD_Data.md`/`S3_Data.md` references with `storage/researchdrive.md`, `storage/s3.md`, `storage/formats.md`, and root `data_map.md`, and added `sysgenDO500` and `HeurekaDO`.
+  - Synchronized `AttieLabData/data_map.md` and `../Heureka/Projects/Skill4AttieData/attie-data/data_map.md` (`Compiled 2026-12-21`, adding `DO500` and `HeurekaDO` entries).
+  - Documented the exact `diff` and refresh workflow in [repos/custody.md](../repos/custody.md) (4/4 external URLs verified via `check-links`).
+- **Pending manual step**: Review, stage, commit, and push changes independently per repository in Source Control (`⌃⇧G`).

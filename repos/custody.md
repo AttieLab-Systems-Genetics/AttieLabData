@@ -24,13 +24,20 @@ The Attie Lab data ecosystem spans private institutional storage and public GitH
 
 ## `data_map.md` & `Heureka` Sync Protocol
 
-[`data_map.md`](../data_map.md) is kept at the **repository root** so raw GitHub URLs referenced by external tools and the `Heureka` [`attie-data` skill](https://github.com/AttieLab-Systems-Genetics/Heureka/tree/main/Projects/Skill4AttieData) remain stable.
+[`data_map.md`](../data_map.md) is kept at the **repository root** so raw GitHub URLs referenced by external tools and the `Heureka` [`attie-data` skill](https://github.com/AttieLab-Systems-Genetics/Heureka/tree/main/Projects/Skill4AttieData) remain stable (`https://raw.githubusercontent.com/AttieLab-Systems-Genetics/AttieLabData/main/data_map.md`).
 
-When updating [ResearchDrive (RD)](../storage/researchdrive.md) or [AWS S3](../storage/s3.md):
+When updating [ResearchDrive (RD)](../storage/researchdrive.md), [AWS S3](../storage/s3.md), or [Data Formats](../storage/formats.md):
 
 1. Update the detailed storage page under `storage/`.
 2. Reflect summary changes (new folders, naming schemas, endpoints, or repos) in [`data_map.md`](../data_map.md) and update its `Compiled` date.
-3. Sync [`data_map.md`](../data_map.md) with `Heureka`'s `attie-data` skill when refreshing the Heureka Bench environment.
+3. Sync the body of [`data_map.md`](../data_map.md) (without the Just-the-Docs YAML frontmatter or mirror banner) into `../Heureka/Projects/Skill4AttieData/attie-data/data_map.md` and update the `compiled` date in `../Heureka/Projects/Skill4AttieData/attie-data/SKILL.md`:
+
+```bash
+# Compare the body of AttieLabData/data_map.md against Heureka's skill copy
+diff -u <(tail -n +14 data_map.md) ../Heureka/Projects/Skill4AttieData/attie-data/data_map.md
+```
+
+4. If Heureka Bench is running locally, verify the live skill copy at `~/Heureka Bench/.heureka/skills/attie-data/` (linked from `../Heureka/Projects/Skill4AttieData/attie-data_link`) reflects the updated `SKILL.md` and `data_map.md`.
 
 ## Shared Agent Conventions
 
