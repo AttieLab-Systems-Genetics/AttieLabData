@@ -7,7 +7,7 @@ nav_exclude: true
 
 ## Context
 - **Repository**: Public Just-the-Docs site ([attielab-systems-genetics.github.io/AttieLabData](https://attielab-systems-genetics.github.io/AttieLabData/)) and lightweight metarepo in `AttieLab-Systems-Genetics` coordinating Attie Lab systems genetics data inventories, formats, project registries, and sibling repositories.
-- **Directories & Key Files**: `storage/` (`researchdrive.md`, `s3.md`, `formats.md`), `repos/` (ecosystem & custody), `projects/` (app/manuscript tracker & `gedi.md`), `roadmap/`, root `data_map.md` (kept at root for `Heureka` raw-URL stability), `_config.yml`, `AttieLabData.code-workspace`, and `chats/` (planning notes).
+- **Directories & Key Files**: `storage/` (`researchdrive.md`, `s3.md`, `formats.md`), `roadmap/` (`README.md`, `repos.md`, `custody.md`, `projects.md`, `gedi.md`), root `data_map.md` (kept at root for `Heureka` raw-URL stability), `_config.yml`, `AttieLabData.code-workspace`, and `chats/` (planning notes).
 - **Local Workspace Siblings**: `sysgenDO1200`, `sysgenDO500`, `HeurekaDO`, `Heureka`, `mkeller3Projects2`, `sysgenAnalysis`, `founder_diet_study`, and `attielab-systems-genetics.github.io` (under `../`); cross-org reference to [`byandell-sysgen/FounderTools`](https://github.com/byandell-sysgen/FounderTools).
 
 ## Role

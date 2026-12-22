@@ -25,7 +25,7 @@ Add lightweight GitHub Actions guardrails (`.github/workflows/docs-check.yml`) s
 
 Establish a lightweight quarterly (or post-release) review across the 9 workspace repos:
 
-- [ ] **`data_map.md` ↔ `Heureka` (`attie-data`) Sync**: Run the `diff` protocol in [repos/custody.md](../repos/custody.md) to keep `AttieLabData/data_map.md`, `Heureka/Projects/Skill4AttieData/attie-data/data_map.md`, and `~/Heureka Bench/.heureka/skills/attie-data/` aligned.
+- [ ] **`data_map.md` ↔ `Heureka` (`attie-data`) Sync**: Run the `diff` protocol in [roadmap/custody.md](../roadmap/custody.md) to keep `AttieLabData/data_map.md`, `Heureka/Projects/Skill4AttieData/attie-data/data_map.md`, and `~/Heureka Bench/.heureka/skills/attie-data/` aligned.
 - [ ] **Sibling `AGENTS.md` Audit**: Confirm all 8 sibling `AGENTS.md` files stay concise (20–35 lines), live in their `.git` roots, and reflect any new directories, workflows, or renamed repos.
 - [ ] **ResearchDrive Symlink & SMB Check**: Confirm local `../` symlinks and nested `.git` roots (`GitHub/` and `R scripts/`) remain intact, and verify no SMB CRLF/LF churn is left uncommitted.
 - [ ] **S3 Custody Re-evaluation**: Review [storage/s3.md](../storage/s3.md) against `adattie-bucket-01`; spin out a dedicated S3 ops repo only if ETL/sync scripts, auto-generated object manifests, or private bucket configs outgrow a single catalog page.
@@ -38,7 +38,7 @@ Preserve independent Git histories and per-study custody (do **not** merge into 
 
 - [ ] **Declarative Repo Manifest (`repos.yaml` or workspace script)**: Evaluate a tiny read-only helper script (e.g., checking `git status -sb`, branch, and remote sync across all 9 repos in `AttieLabData.code-workspace`, including nested `GitHub/` and `R scripts/` `.git` roots).
 - [ ] **Cross-Org Coordination (`AttieLab-Systems-Genetics` ↔ `byandell-sysgen/FounderTools`)**: Evaluate whether shared conventions (storage schemas, Shiny/DoIT deployment templates, `AGENTS.md` updates) benefit from a shared manifest or meta-harness pattern (see [Metarepos & Synthetic Monorepos](https://byandell.github.io/DocumentTools/github/design/metarepo/)).
-- [ ] **AI-Ready Dataset Discovery (GeDi / `HeurekaDO`)**: Assess whether `HeurekaDO/00_manifest/file_registry.csv` and `data_map.md` should adopt emerging community metadata conventions from the 2026 CTC GeDi / `qtl2mr` initiative ([projects/gedi.md](../projects/gedi.md)).
+- [ ] **AI-Ready Dataset Discovery (GeDi / `HeurekaDO`)**: Assess whether `HeurekaDO/00_manifest/file_registry.csv` and `data_map.md` should adopt emerging community metadata conventions from the 2026 CTC GeDi / `qtl2mr` initiative ([roadmap/gedi.md](../roadmap/gedi.md)).
 
 ---
 

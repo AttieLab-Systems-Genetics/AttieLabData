@@ -1,9 +1,7 @@
 ---
 title: "Projects & Apps"
+parent: "Roadmap"
 nav_order: 3
-has_children: true
-redirect_from:
-  - /projects.html
 ---
 
 # Attie Lab Projects & Apps

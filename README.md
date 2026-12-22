@@ -6,7 +6,22 @@ permalink: /
 
 # Attie Lab Data
 
-`AttieLabData` is the public documentation site and lightweight coordination metarepo for systems genetics data and analysis tools from the [Attie Lab](https://attielab.biochem.wisc.edu/) at the [University of Wisconsin–Madison](https://www.wisc.edu/). It coordinates repositories in the [AttieLab-Systems-Genetics](https://github.com/AttieLab-Systems-Genetics) GitHub organization and aligns cross-organizationally with [byandell-sysgen/FounderTools](https://github.com/byandell-sysgen/FounderTools).
+`AttieLabData` documents systems genetics data and analysis tools for the
+[Alan Attie Lab](https://attielab.biochem.wisc.edu/)
+at the
+[University of Wisconsin–Madison](https://www.wisc.edu/).
+It is a lightweight
+[metarepo](https://byandell.github.io/DocumentTools/github/design/metarepo/)
+that oversees other repositories (repos) that are each embedded in
+[ResearchDrive (`RD`)](https://researchdrive.wisc.edu/)
+data storage areas developed by the Attie Lab.
+In addition, it documents use of an
+[AWS Research Object Storage (`S3`) bucket](https://it.wisc.edu/services/research-object-storage-s3/)
+for rapid deployment of tools that reveal these data.
+These repos are hosted on the
+[AttieLab-Systems-Genetics](https://attielab-systems-genetics.github.io/) GitHub organization
+with additional tools developed and maintained in the
+[byandell-sysgen](https://byandell-sysgen.github.io/) GitHub organization.
 
 ## Data Storage Units
 
@@ -19,9 +34,7 @@ Attie Lab data reside in three major institutional storage areas—two partition
 ## Documentation Sections
 
 - [Data Storage](storage/README.md) — [ResearchDrive (`RD`)](storage/researchdrive.md), [AWS S3 (`adattie-bucket-01`)](storage/s3.md), [Data Formats (`RDS`, `qtl2fst`, `sqlite`, `Parquet`)](storage/formats.md), and [`data_map.md`](data_map.md).
-- [Repository Ecosystem](repos/README.md) — Architecture diagram, coordinated repository matrix, multi-root workspace (`AttieLabData.code-workspace`), and [Custody & AI Sync](repos/custody.md).
-- [Projects & Apps](projects/README.md) — Active Attie Lab web applications, migration plans, manuscript tracker, and [GeDi Mouse Data](projects/gedi.md) workshop notes.
-- [Metarepo Roadmap](roadmap/README.md) — Phased rollout from metarepo scaffolding through cross-repo `AGENTS.md` alignment and automated governance.
+- [Roadmap](roadmap/README.md) — Metarepo rollout, [Repository Ecosystem](roadmap/repos.md), [Custody & AI Sync](roadmap/custody.md), [Projects & Apps](roadmap/projects.md), and [GeDi Mouse Data](roadmap/gedi.md).
 
 ## Related References
 

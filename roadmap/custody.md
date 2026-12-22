@@ -1,7 +1,7 @@
 ---
 title: "Custody & AI Sync"
-parent: "Repository Ecosystem"
-nav_order: 1
+parent: "Roadmap"
+nav_order: 2
 ---
 
 # Custody Boundaries & AI Sync

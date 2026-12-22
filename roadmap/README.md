@@ -1,6 +1,7 @@
 ---
-title: "Metarepo Roadmap"
-nav_order: 4
+title: "Roadmap"
+nav_order: 2
+has_children: true
 ---
 
 # Metarepo Roadmap
@@ -27,10 +28,17 @@ nav_order: 4
 
 ## Phase 4: App Registry, Custody & Format Alignment *(In Progress)*
 
-- [ ] Flesh out [Projects & Apps](../projects/README.md) with repository links, live deployment URLs, and manuscript citations as apps go live.
+- [ ] Flesh out [Projects & Apps](projects.md) with repository links, live deployment URLs, and manuscript citations as apps go live.
 - [ ] Align S3/FST and Parquet conventions across [Data Formats](../storage/formats.md), `founder_diet_study/DEVELOPER.md`, and [FounderTools](https://byandell-sysgen.github.io/FounderTools/).
 
 ## Phase 5: Automated Governance & Synthetic Monorepo Evolution
 
 - [ ] Add automated link and Jekyll build verification (via `check-links` and optional GitHub Actions).
 - [ ] Evaluate manifest-based or meta-harness cross-repo tooling as multi-repo AI workflows mature.
+
+## Section Guides
+
+- [Repository Ecosystem](repos.md) — Architecture diagram, coordinated repository matrix, and multi-root IDE workspace.
+- [Custody & AI Sync](custody.md) — Public/private storage boundaries, `data_map.md` synchronization with `Heureka`, and `AGENTS.md` conventions.
+- [Projects & Apps](projects.md) — Active Attie Lab web applications, migration plans, and manuscript tracker.
+- [GeDi Mouse Data](gedi.md) — 2026 CTC workshop notes on sharing GeDi mouse data and `qtl2mr`.

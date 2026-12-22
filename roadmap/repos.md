@@ -1,7 +1,7 @@
 ---
 title: "Repository Ecosystem"
-nav_order: 2
-has_children: true
+parent: "Roadmap"
+nav_order: 1
 ---
 
 # Repository Ecosystem
@@ -72,6 +72,6 @@ flowchart TB
 
 For local cross-repo work in VS Code or Antigravity IDE, open `AttieLabData.code-workspace` (at the repository root) rather than opening a single folder. It attaches local sibling clones from `../` (`sysgenDO1200`, `sysgenDO500`, `HeurekaDO`, `Heureka`, `mkeller3Projects2`, `sysgenAnalysis`, `founder_diet_study`, and `attielab-systems-genetics.github.io`) while keeping each repository's Git history independent.
 
-## Section Guides
+## Related Guides
 
 - [Custody & AI Sync](custody.md) — Public/private storage boundaries, `data_map.md` synchronization with `Heureka`, and `AGENTS.md` conventions.

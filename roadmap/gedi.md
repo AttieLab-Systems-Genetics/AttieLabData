@@ -1,10 +1,7 @@
 ---
 title: "GeDi Mouse Data"
-parent: "Projects & Apps"
-nav_order: 1
-redirect_from:
-  - /gedi.html
-  - /gedi/
+parent: "Roadmap"
+nav_order: 4
 ---
 
 # Sharing GeDi Mouse Data in the Age of AI

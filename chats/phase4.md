@@ -4,9 +4,9 @@ This plan continues [chats/phase3.md](phase3.md). Because several Attie Lab web 
 
 ---
 
-## 1. Expand & Standardize the App Registry ([projects/README.md](../projects/README.md))
+## 1. Expand & Standardize the App Registry ([roadmap/projects.md](../roadmap/projects.md))
 
-Evolve the table in [projects/README.md](../projects/README.md) from a status list into a durable registry by adding columns for **Repository**, **Live URL**, **Data Backend** (`RD` / `S3` / Posit Connect), and **Manuscript / DOI** as they become available.
+Evolve the table in [roadmap/projects.md](../roadmap/projects.md) from a status list into a durable registry by adding columns for **Repository**, **Live URL**, **Data Backend** (`RD` / `S3` / Posit Connect), and **Manuscript / DOI** as they become available.
 
 ### Incremental App Checklist
 
@@ -27,7 +27,7 @@ Evolve the table in [projects/README.md](../projects/README.md) from a status li
 - [ ] **Mark's gene report app** *(Mark)*: Document `mkeller3` server / `HeurekaDO/99_derived/` dependency without exposing private endpoints.
 
 **Community & Workshops**
-- [ ] **[projects/gedi.md](../projects/gedi.md)**: Add 2026 CTC workshop slides/links (`qtl2mr`, GeDi Data Ecosystem) when posted.
+- [ ] **[roadmap/gedi.md](../roadmap/gedi.md)**: Add 2026 CTC workshop slides/links (`qtl2mr`, GeDi Data Ecosystem) when posted.
 
 ---
 
@@ -46,12 +46,12 @@ Reconcile format guidance across the three active data-lake patterns in the ecos
 
 ---
 
-## 3. Custody & Deployment Patterns for Migrating Apps ([repos/custody.md](../repos/custody.md))
+## 3. Custody & Deployment Patterns for Migrating Apps ([roadmap/custody.md](../roadmap/custody.md))
 
-- [ ] Document deployment custody tiers in [repos/custody.md](../repos/custody.md):
+- [ ] Document deployment custody tiers in [roadmap/custody.md](../roadmap/custody.md):
   - **Pre-publication / internal**: Posit Connect (authenticated) or private repo + `staticrypt` report; never commit raw data or credentials.
   - **Public / post-publication**: Public GitHub Pages / DoIT web app backed by read-only S3 (`prod/`) or public static bundles.
-- [ ] Whenever a new app endpoint or S3 prefix goes live, update [storage/s3.md](../storage/s3.md) (if applicable), [projects/README.md](../projects/README.md), and [data_map.md](../data_map.md), then sync with `../Heureka/Projects/Skill4AttieData/attie-data/data_map.md`.
+- [ ] Whenever a new app endpoint or S3 prefix goes live, update [storage/s3.md](../storage/s3.md) (if applicable), [roadmap/projects.md](../roadmap/projects.md), and [data_map.md](../data_map.md), then sync with `../Heureka/Projects/Skill4AttieData/attie-data/data_map.md`.
 
 ---
 
@@ -61,7 +61,7 @@ Because Phase 4 updates will happen incrementally over time, run this lightweigh
 
 1. Verify all new external URLs and internal links with `check-links` (`python3 scripts/check_links.py --file <edited-file>`).
 2. Confirm no private credentials, internal-only URLs, or raw data files are committed.
-3. If [data_map.md](../data_map.md) changed, sync its body to `../Heureka/Projects/Skill4AttieData/attie-data/data_map.md` using the `diff` check in [repos/custody.md](../repos/custody.md).
+3. If [data_map.md](../data_map.md) changed, sync its body to `../Heureka/Projects/Skill4AttieData/attie-data/data_map.md` using the `diff` check in [roadmap/custody.md](../roadmap/custody.md).
 4. Record dated progress entries in the **Progress Log** below.
 
 ---
