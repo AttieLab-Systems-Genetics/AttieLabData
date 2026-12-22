@@ -1,3 +1,9 @@
+---
+title: "Metarepo Design"
+parent: "Guides"
+nav_order: 1
+---
+
 # AttieLabData Metarepo Design
 
 `AttieLab-Systems-Genetics/AttieLabData` is evolving into a **lightweight metarepo** with two complementary roles (following the pattern in [Metarepos & Synthetic Monorepos](https://byandell.github.io/DocumentTools/github/design/metarepo/) and [byandell-sysgen/FounderTools](https://github.com/byandell-sysgen/FounderTools)):
@@ -32,8 +38,8 @@ Current files in `AttieLabData`:
 | `RD_Data.md` → [storage/researchdrive.md](../storage/researchdrive.md) | UW ResearchDrive (`adattie`, `mkeller3`) inventory | Fixed minor Markdown typo (``[`mkeller3Projects2`]``) and moved under `storage/` in Phase 2. |
 | `S3_Data.md` → [storage/s3.md](../storage/s3.md) | AWS S3 (`adattie-bucket-01/2026/`) layout (`prod/`, `dev/`, `physiological_qtl_app_s3/`) | Fixed minor backtick typo (`` `liver_isoforms` ``) and moved under `storage/` in Phase 2. |
 | [data_map.md](../data_map.md) | Condensed AI-ready data map mirrored from `Heureka`'s `attie-data` skill | Kept at repo root with `parent: "Data Storage"` frontmatter for raw-URL stability. |
-| `projects.md` → [projects/README.md](../projects/README.md) | Informal bullet list of ~10 lab apps & manuscripts | Converted into a structured tracker table under `projects/` in Phase 2. |
-| `gedi.md` → [projects/gedi.md](../projects/gedi.md) | Notes on 2026 CTC GeDi Mouse Data workshop & `qtl2mr` | Moved under `projects/` with Just-the-Docs frontmatter in Phase 2. |
+| `projects.md` → [roadmap/projects.md](../roadmap/projects.md) | Informal bullet list of ~10 lab apps & manuscripts | Converted into a structured tracker table in Phase 2 (consolidated into `roadmap/`). |
+| `gedi.md` → [roadmap/gedi.md](../roadmap/gedi.md) | Notes on 2026 CTC GeDi Mouse Data workshop & `qtl2mr` | Moved with Just-the-Docs frontmatter in Phase 2 (consolidated into `roadmap/`). |
 | [AGENTS.md](../AGENTS.md) | Project agent contract (CRAFT, 28 lines) | Created in Step 0; exclude from Jekyll pages in `_config.yml`. |
 | `.gitignore` | Ignores `.Rproj.user`, `.Rhistory`, `*.Rproj`, etc. | Keep clean; ensure data artifacts (`.rds`, `.fst`, `.parquet`, `.sqlite`) are never committed. |
 
@@ -188,7 +194,7 @@ Following [Multi-Folder Workspaces for Metarepos](https://byandell.github.io/Doc
 - [x] Keep `data_map.md` at the repo root (with `parent: "Data Storage"`) and add `redirect_from:` frontmatter for moved pages.
 - [x] Enable GitHub Pages on `AttieLab-Systems-Genetics/AttieLabData` (`main` branch, root `/`) and verify structure and relative links locally.
 
-See [chats/phase2.md](phase2.md) for the expanded Phase 2 log.
+See [guides/phase2.md](phase2.md) for the expanded Phase 2 log.
 
 ### Phase 3: Multi-Root Workspace, Org Site Link & Cross-Repo `AGENTS.md` Sync *(Next)*
 
@@ -197,7 +203,7 @@ See [chats/phase2.md](phase2.md) for the expanded Phase 2 log.
 - [ ] Audit/scaffold concise CRAFT `AGENTS.md` files in the 8 local sibling repos with reciprocal links back to `AttieLabData`.
 - [ ] Verify and formalize the sync protocol between `AttieLabData/data_map.md` and `Heureka/Projects/Skill4AttieData` (`attie-data` skill).
 
-See [chats/phase3.md](phase3.md) for the expanded Phase 3 plan.
+See [guides/phase3.md](phase3.md) for the expanded Phase 3 plan.
 
 ### Phase 4: Lab App Registry, Custody & Format Standards
 

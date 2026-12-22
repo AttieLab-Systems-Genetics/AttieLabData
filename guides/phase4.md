@@ -1,6 +1,12 @@
+---
+title: "Phase 4: App Registry & Formats"
+parent: "Guides"
+nav_order: 4
+---
+
 # Phase 4: App Registry, Custody & Format Alignment *(Work in Progress)*
 
-This plan continues [chats/phase3.md](phase3.md). Because several Attie Lab web applications are actively under development, migrating off Shiny, or awaiting manuscript publication, Phase 4 is structured as a **living work-in-progress** plan to be executed incrementally as each app reaches a milestone.
+This plan continues [guides/phase3.md](phase3.md). Because several Attie Lab web applications are actively under development, migrating off Shiny, or awaiting manuscript publication, Phase 4 is structured as a **living work-in-progress** plan to be executed incrementally as each app reaches a milestone.
 
 ---
 
@@ -68,4 +74,4 @@ Because Phase 4 updates will happen incrementally over time, run this lightweigh
 
 ## Progress Log
 
-- **2026-12-21**: Created Phase 4 work-in-progress plan (`chats/phase4.md`) and marked Phase 4 *In Progress* in [roadmap/README.md](../roadmap/README.md).
+- **2026-12-21**: Created Phase 4 work-in-progress plan (`guides/phase4.md`) and marked Phase 4 *In Progress* in [roadmap/README.md](../roadmap/README.md).

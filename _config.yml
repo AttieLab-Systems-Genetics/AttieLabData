@@ -18,8 +18,8 @@ nav_external_links:
     url: https://github.com/AttieLab-Systems-Genetics/AttieLabData
     hide_icon: false
     opens_in_new_tab: true
-  - title: AttieLab-Systems-Genetics Org
-    url: https://github.com/AttieLab-Systems-Genetics
+  - title: AttieLab-Systems-Genetics
+    url: https://AttieLab-Systems-Genetics.github.io
     hide_icon: false
     opens_in_new_tab: true
 
@@ -30,7 +30,6 @@ mermaid:
 
 exclude:
   - "AGENTS.md"
-  - "chats/"
   - "*.code-workspace"
   - "*.Rproj"
 

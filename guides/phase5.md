@@ -1,6 +1,12 @@
+---
+title: "Phase 5: Governance & Tooling"
+parent: "Guides"
+nav_order: 5
+---
+
 # Phase 5: Automated Governance & Synthetic Monorepo Evolution *(Planned)*
 
-This plan continues [chats/phase4.md](phase4.md) and [chats/design.md](design.md). Phase 5 focuses on lightweight automation, drift prevention, and evaluating cross-repo AI tooling once the core documentation (Phases 1–3) and active app migrations (Phase 4) stabilize.
+This plan continues [guides/phase4.md](phase4.md) and [guides/design.md](design.md). Phase 5 focuses on lightweight automation, drift prevention, and evaluating cross-repo AI tooling once the core documentation (Phases 1–3) and active app migrations (Phase 4) stabilize.
 
 ---
 

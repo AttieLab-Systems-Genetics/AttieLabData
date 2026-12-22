@@ -1,6 +1,12 @@
+---
+title: "Phase 3: Multi-Root Workspace & AGENTS.md"
+parent: "Guides"
+nav_order: 3
+---
+
 # Phase 3: Multi-Root Workspace, Org Site Link & Cross-Repo `AGENTS.md` Alignment
 
-This plan continues [chats/design.md](design.md) and [chats/phase2.md](phase2.md). With `AttieLabData` refactored and published to GitHub Pages (`https://attielab-systems-genetics.github.io/AttieLabData/`), Phase 3 activates the multi-root workspace and aligns the local sibling repositories in `../`.
+This plan continues [guides/design.md](design.md) and [guides/phase2.md](phase2.md). With `AttieLabData` refactored and published to GitHub Pages (`https://attielab-systems-genetics.github.io/AttieLabData/`), Phase 3 activates the multi-root workspace and aligns the local sibling repositories in `../`.
 
 ---
 
@@ -41,7 +47,7 @@ Follow [Multi-Folder Workspaces for Metarepos](https://byandell.github.io/Docume
 
 - Inspect `../attielab-systems-genetics.github.io` to see how organization repos and resources are listed.
 - Add a prominent link to the published `AttieLabData` metarepo site (`https://attielab-systems-genetics.github.io/AttieLabData/`) and GitHub repository (`https://github.com/AttieLab-Systems-Genetics/AttieLabData`).
-- Check off the final Phase 2 item in [roadmap/README.md](../roadmap/README.md) and [chats/phase2.md](phase2.md).
+- Check off the final Phase 2 item in [roadmap/README.md](../roadmap/README.md) and [guides/phase2.md](phase2.md).
 
 ---
 
@@ -72,7 +78,7 @@ For each local sibling repository in `AttieLabData.code-workspace`, check whethe
 - Confirm that any raw GitHub URLs pointing to `AttieLabData` resolve cleanly after the Phase 2 refactor:
   - `data_map.md` remains at the repo root (`raw.githubusercontent.com/AttieLab-Systems-Genetics/AttieLabData/main/data_map.md`).
   - Update any references in `Heureka` that still point to old root paths (`RD_Data.md`, `S3_Data.md`) so they point to `storage/researchdrive.md` and `storage/s3.md`.
-- Document the exact refresh command/steps in [repos/custody.md](../repos/custody.md) so `data_map.md` never drifts out of sync.
+- Document the exact refresh command/steps in [roadmap/custody.md](../roadmap/custody.md) so `data_map.md` never drifts out of sync.
 
 ---
 
@@ -81,7 +87,7 @@ For each local sibling repository in `AttieLabData.code-workspace`, check whethe
 - Validate every new/updated `AGENTS.md` (20–35 lines, single `# H1`, no duplication of `~/.agents/AGENTS.md`, valid relative links).
 - Run `check-links` across modified docs in `AttieLabData` and `attielab-systems-genetics.github.io`.
 - Stage, review, commit, and push changes **independently per repository** in Source Control (`⌃⇧G`)—or via `git -C ../<repo> status -sb`—preserving separate Git histories.
-- Record completed Phase 3 outcomes in this file (`chats/phase3.md`) and update [roadmap/README.md](../roadmap/README.md).
+- Record completed Phase 3 outcomes in this file (`guides/phase3.md`) and update [roadmap/README.md](../roadmap/README.md).
 
 ---
 
@@ -90,7 +96,7 @@ For each local sibling repository in `AttieLabData.code-workspace`, check whethe
 - **Multi-root workspace symlinks**: Replaced the 0-byte `../founder_diet_study` file with a symlink to `/Volumes/adattie/General/founder_diet_study` and documented all 6 required `../` symlinks in Step 1.
 - **Organization site (`../attielab-systems-genetics.github.io`)**:
   - Updated `README.md` with prominent links to `https://attielab-systems-genetics.github.io/AttieLabData/`, `https://github.com/AttieLab-Systems-Genetics/AttieLabData`, core sibling repositories, and `byandell-sysgen/FounderTools` (16/16 external URLs verified via `check-links`).
-  - Marked Phase 2 complete in [roadmap/README.md](../roadmap/README.md) and [chats/phase2.md](phase2.md).
+  - Marked Phase 2 complete in [roadmap/README.md](../roadmap/README.md) and [guides/phase2.md](phase2.md).
 - **Sibling `AGENTS.md` scaffolding (8 repos, each placed in its `.git` root; 19–23 lines, single `# H1`)**:
   - `../sysgenDO1200/GitHub/AGENTS.md`
   - `../sysgenDO500/GitHub/AGENTS.md`
@@ -103,5 +109,5 @@ For each local sibling repository in `AttieLabData.code-workspace`, check whethe
 - **`data_map.md` ↔ `Heureka` (`attie-data` skill) alignment**:
   - Updated `../Heureka/Projects/Skill4AttieData/attie-data/SKILL.md` to replace legacy `RD_Data.md`/`S3_Data.md` references with `storage/researchdrive.md`, `storage/s3.md`, `storage/formats.md`, and root `data_map.md`, and added `sysgenDO500` and `HeurekaDO`.
   - Synchronized `AttieLabData/data_map.md` and `../Heureka/Projects/Skill4AttieData/attie-data/data_map.md` (`Compiled 2026-12-21`, adding `DO500` and `HeurekaDO` entries).
-  - Documented the exact `diff` and refresh workflow in [repos/custody.md](../repos/custody.md) (4/4 external URLs verified via `check-links`).
+  - Documented the exact `diff` and refresh workflow in [roadmap/custody.md](../roadmap/custody.md) (4/4 external URLs verified via `check-links`).
 - **Pending manual step**: Review, stage, commit, and push changes independently per repository in Source Control (`⌃⇧G`).

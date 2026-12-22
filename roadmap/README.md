@@ -24,7 +24,7 @@ that organizes the varied repositories and resources of the
 ## Phase 1: Metarepo Foundation *(Complete)*
 
 - [x] Scaffold concise CRAFT `AGENTS.md` (`agents-craft` skill).
-- [x] Document architecture and design decisions in `chats/design.md`.
+- [x] Document architecture and design decisions in [guides/design.md](../guides/design.md).
 - [x] Add `_config.yml` (Just-the-Docs, Mermaid `10.9.1`, `jekyll-relative-links`, `jekyll-redirect-from`) and `AttieLabData.code-workspace` for local sibling clones in `../`.
 
 ## Phase 2: Documentation Refactor & GitHub Pages *(Complete)*

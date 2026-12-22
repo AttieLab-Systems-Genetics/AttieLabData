@@ -1,6 +1,12 @@
+---
+title: "Phase 2: Documentation Refactor"
+parent: "Guides"
+nav_order: 2
+---
+
 # Phase 2: Metarepo Scaffolding & Just-the-Docs Refactor
 
-This log continues [chats/design.md](design.md) in a separate file (following `FounderTools/chats/phase2.md`) to keep planning notes concise and easy to scan.
+This log continues [guides/design.md](design.md) in a separate file (following `FounderTools/chats/phase2.md`) to keep planning notes concise and easy to scan.
 
 ---
 
@@ -36,11 +42,11 @@ This log continues [chats/design.md](design.md) in a separate file (following `F
   - [`storage/formats.md`](../storage/formats.md) — Extracted Data Formats and FST vs. Parquet comparison from `README.md`.
   - [`data_map.md`](../data_map.md) — Kept at repo root with `parent: "Data Storage"`, `nav_order: 4`.
 - **`repos/`** (`nav_order: 2`, `has_children: true`):
-  - [`repos/README.md`](../repos/README.md) — Ecosystem Mermaid diagram, repository matrix, and workspace guide.
-  - [`repos/custody.md`](../repos/custody.md) — Public/private custody rules, `data_map.md` / `Heureka` sync protocol, and `AGENTS.md` conventions.
-- **`projects/`** (`nav_order: 3`, `has_children: true`):
-  - [`projects/README.md`](../projects/README.md) — Migrated from `projects.md` (`redirect_from: [/projects.html]`) into a structured app & manuscript tracker.
-  - [`projects/gedi.md`](../projects/gedi.md) — Migrated from `gedi.md` (`redirect_from: [/gedi.html, /gedi/]`).
+  - [`roadmap/repos.md`](../roadmap/repos.md) *(originally `repos/README.md`)* — Ecosystem repository matrix and workspace guide.
+  - [`roadmap/custody.md`](../roadmap/custody.md) *(originally `repos/custody.md`)* — Public/private custody rules, `data_map.md` / `Heureka` sync protocol, and `AGENTS.md` conventions.
+- **`projects/`** *(later consolidated into `roadmap/`)*:
+  - [`roadmap/projects.md`](../roadmap/projects.md) *(originally `projects/README.md`)* — Migrated from `projects.md` into a structured app & manuscript tracker.
+  - [`roadmap/gedi.md`](../roadmap/gedi.md) *(originally `projects/gedi.md`)* — Migrated from `gedi.md`.
 - **`roadmap/`** (`nav_order: 4`):
   - [`roadmap/README.md`](../roadmap/README.md) — Public 5-phase metarepo roadmap.
 - **Root updates**:
@@ -54,4 +60,4 @@ This log continues [chats/design.md](design.md) in a separate file (following `F
 
 1. ~~Review, commit, and push these changes to `AttieLab-Systems-Genetics/AttieLabData`.~~ *(Done)*
 2. ~~In GitHub **Settings → Pages**, set **Source** to **Deploy from a branch** (`main` / `/ (root)`) so `https://attielab-systems-genetics.github.io/AttieLabData/` publishes.~~ *(Done)*
-3. ~~Add a link to `https://attielab-systems-genetics.github.io/AttieLabData/` in sibling repo `../attielab-systems-genetics.github.io` — moved into [chats/phase3.md](phase3.md) once the multi-root workspace is open.~~ *(Done in Phase 3)*
+3. ~~Add a link to `https://attielab-systems-genetics.github.io/AttieLabData/` in sibling repo `../attielab-systems-genetics.github.io` — moved into [guides/phase3.md](phase3.md) once the multi-root workspace is open.~~ *(Done in Phase 3)*
