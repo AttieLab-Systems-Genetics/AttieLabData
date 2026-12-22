@@ -6,7 +6,20 @@ has_children: true
 
 # Metarepo Roadmap
 
-`AttieLabData` is adopting the lightweight metarepo pattern described in [Metarepos & Synthetic Monorepos](https://byandell.github.io/DocumentTools/github/design/metarepo/) and demonstrated in [byandell-sysgen/FounderTools](https://github.com/byandell-sysgen/FounderTools).
+This is a roadmap to
+[AttieLabData](https://attielab-systems-genetics.github.io/AttieLabData/),
+a
+[lightweight metarepo](https://byandell.github.io/DocumentTools/github/design/metarepo/)
+that organizes the varied repositories and resources of the
+[Alan Attie Lab](https://attielab.biochem.wisc.edu/).
+
+## Section Guides
+
+- [Architecture Diagrams](diagram.md) — Overview of external tool connections (`Heureka`, `FounderTools`, `qtl2tools`), data storage, and analysis/app workflows.
+- [Repository Ecosystem](repos.md) — Coordinated repository matrix and multi-root IDE workspace.
+- [Custody & AI Sync](custody.md) — Public/private storage boundaries, `data_map.md` synchronization with `Heureka`, and `AGENTS.md` conventions.
+- [Projects & Apps](projects.md) — Active Attie Lab web applications, migration plans, and manuscript tracker.
+- [GeDi Mouse Data](gedi.md) — 2026 CTC workshop notes on sharing GeDi mouse data and `qtl2mr`.
 
 ## Phase 1: Metarepo Foundation *(Complete)*
 
@@ -35,10 +48,3 @@ has_children: true
 
 - [ ] Add automated link and Jekyll build verification (via `check-links` and optional GitHub Actions).
 - [ ] Evaluate manifest-based or meta-harness cross-repo tooling as multi-repo AI workflows mature.
-
-## Section Guides
-
-- [Repository Ecosystem](repos.md) — Architecture diagram, coordinated repository matrix, and multi-root IDE workspace.
-- [Custody & AI Sync](custody.md) — Public/private storage boundaries, `data_map.md` synchronization with `Heureka`, and `AGENTS.md` conventions.
-- [Projects & Apps](projects.md) — Active Attie Lab web applications, migration plans, and manuscript tracker.
-- [GeDi Mouse Data](gedi.md) — 2026 CTC workshop notes on sharing GeDi mouse data and `qtl2mr`.

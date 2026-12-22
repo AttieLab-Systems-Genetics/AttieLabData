@@ -1,54 +1,14 @@
 ---
 title: "Repository Ecosystem"
 parent: "Roadmap"
-nav_order: 1
+nav_order: 2
 ---
 
 # Repository Ecosystem
 
 `AttieLabData` acts as a lightweight metarepo coordinating independent repositories in the [AttieLab-Systems-Genetics](https://github.com/AttieLab-Systems-Genetics) GitHub organization—and aligning cross-organizationally with [byandell-sysgen/FounderTools](https://github.com/byandell-sysgen/FounderTools)—without merging their Git histories or altering their custody boundaries.
 
-## Architecture Overview
-
-```mermaid
-flowchart TB
-  subgraph STORAGE["Institutional Data Storage (Private / Authenticated)"]
-    direction LR
-    RD_AD["ResearchDrive: adattie"]
-    RD_MK["ResearchDrive: mkeller3"]
-    S3["AWS S3: adattie-bucket-01"]
-  end
-
-  subgraph META["Coordination Metarepo (Public)"]
-    ALD["AttieLab-Systems-Genetics/AttieLabData"]
-  end
-
-  subgraph DATA_REPOS["Data-Documentation Repos"]
-    direction LR
-    DO1200["sysgenDO1200"]
-    DO500["sysgenDO500"]
-    HDO["HeurekaDO"]
-    FDS["founder_diet_study"]
-  end
-
-  subgraph CODE_REPOS["Analysis, Discovery & App Repos"]
-    direction LR
-    MKP2["mkeller3Projects2"]
-    SGA["sysgenAnalysis"]
-    HEU["Heureka (attie-data skill)"]
-    APPS["QTL Viewer / Mouse-SNP-Wizard / qtl2shiny"]
-  end
-
-  subgraph CROSS_ORG["Companion Metarepo (byandell-sysgen)"]
-    FT["FounderTools (foundr*, Founder*Study)"]
-  end
-
-  STORAGE -.->|"metadata & schemas only"| ALD
-  ALD -->|"coordinates & links"| DATA_REPOS
-  ALD -->|"coordinates & links"| CODE_REPOS
-  ALD <-->|"S3/FST & Founder alignment"| CROSS_ORG
-  HEU <-->|"syncs data_map.md"| ALD
-```
+See [Architecture Diagrams](diagram.md) for visual maps of external tool connections, institutional data storage, and analysis/app repositories.
 
 ## Coordinated Repositories
 

@@ -1,7 +1,7 @@
 ---
 title: "Custody & AI Sync"
 parent: "Roadmap"
-nav_order: 2
+nav_order: 3
 ---
 
 # Custody Boundaries & AI Sync

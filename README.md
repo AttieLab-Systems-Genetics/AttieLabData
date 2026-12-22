@@ -34,7 +34,7 @@ Attie Lab data reside in three major institutional storage areas—two partition
 ## Documentation Sections
 
 - [Data Storage](storage/README.md) — [ResearchDrive (`RD`)](storage/researchdrive.md), [AWS S3 (`adattie-bucket-01`)](storage/s3.md), [Data Formats (`RDS`, `qtl2fst`, `sqlite`, `Parquet`)](storage/formats.md), and [`data_map.md`](data_map.md).
-- [Roadmap](roadmap/README.md) — Metarepo rollout, [Repository Ecosystem](roadmap/repos.md), [Custody & AI Sync](roadmap/custody.md), [Projects & Apps](roadmap/projects.md), and [GeDi Mouse Data](roadmap/gedi.md).
+- [Roadmap](roadmap/README.md) — Metarepo rollout, [Architecture Diagrams](roadmap/diagram.md), [Repository Ecosystem](roadmap/repos.md), [Custody & AI Sync](roadmap/custody.md), [Projects & Apps](roadmap/projects.md), and [GeDi Mouse Data](roadmap/gedi.md).
 
 ## Related References
 

@@ -1,7 +1,7 @@
 ---
 title: "GeDi Mouse Data"
 parent: "Roadmap"
-nav_order: 4
+nav_order: 5
 ---
 
 # Sharing GeDi Mouse Data in the Age of AI
