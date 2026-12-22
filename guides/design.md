@@ -6,10 +6,13 @@ nav_order: 1
 
 # AttieLabData Metarepo Design
 
-`AttieLab-Systems-Genetics/AttieLabData` is evolving into a **lightweight metarepo** with two complementary roles (following the pattern in [Metarepos & Synthetic Monorepos](https://byandell.github.io/DocumentTools/github/design/metarepo/) and [byandell-sysgen/FounderTools](https://github.com/byandell-sysgen/FounderTools)):
+`AttieLab-Systems-Genetics/AttieLabData` is evolving into a **lightweight metarepo** with two complementary roles (following the pattern in [Design a Metarepo](https://byandell.github.io/DocumentTools/github/design/metarepo/) and [byandell-sysgen/FounderTools](https://github.com/byandell-sysgen/FounderTools)):
 
 1. **Public data & ecosystem portal**: A Just-the-Docs GitHub Pages site (`https://attielab-systems-genetics.github.io/AttieLabData/`) documenting Attie Lab storage units (UW ResearchDrive and AWS S3), file format standards (`RDS`, `qtl2fst`, `sqlite`, `Parquet`), active lab projects/apps, and AI-ready data maps.
 2. **Suite & data coordinator (lightweight metarepo)**: Connects independent `AttieLab-Systems-Genetics` repositories (and cross-org `byandell-sysgen/FounderTools`) via shared `AGENTS.md` conventions, a portable `.code-workspace` file, clear public/private custody boundaries, and a phased roadmap—without merging separate Git histories into a monorepo.
+
+See
+[Architecture Diagrams](../roadmap/diagram.md).
 
 ---
 
