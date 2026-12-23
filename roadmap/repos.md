@@ -26,7 +26,7 @@ See [Architecture Diagrams](diagram.md) for visual maps of external tool connect
 | [Mouse-SNP-Wizard](https://github.com/AttieLab-Systems-Genetics/Mouse-SNP-Wizard) | `AttieLab-Systems-Genetics` | `main` | Mouse SNP query and visualization tool |
 | [qtl2shiny](https://github.com/AttieLab-Systems-Genetics/qtl2shiny) / [qtl2shinyApp](https://github.com/AttieLab-Systems-Genetics/qtl2shinyApp) | `AttieLab-Systems-Genetics` | `master` / `main` | R/qtl2 Shiny app and operational deployment |
 | [attielab-systems-genetics.github.io](https://github.com/AttieLab-Systems-Genetics/attielab-systems-genetics.github.io) | `AttieLab-Systems-Genetics` | `main` | Organization website for `AttieLab-Systems-Genetics` |
-| [FounderTools](https://github.com/byandell-sysgen/FounderTools) | `byandell-sysgen` | `main` | Companion metarepo for the Founder suite (`foundr`, `FounderData`, `foundrShiny`, `foundrHarmony`, `FounderCalciumStudy`, `FounderDietStudy`) |
+| [FounderTools](https://github.com/byandell-sysgen/FounderTools) | `byandell-sysgen` | `main` | Companion metarepo for the Founder suite (`byandell/dataStore`, `foundr`, `foundrShiny`, `foundrHarmony`, `FounderCalciumStudy`, `FounderDietStudy`) |
 
 ## Multi-Root IDE Workspace
 

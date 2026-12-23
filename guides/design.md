@@ -88,7 +88,7 @@ flowchart TB
   end
 
   subgraph CROSS_ORG["Cross-Org Companion Metarepo (byandell-sysgen)"]
-    FT["FounderTools\n(foundr, FounderData, foundrShiny, foundrHarmony\n+ FounderCalciumStudy / FounderDietStudy)"]
+    FT["FounderTools\n(dataStore, foundr, foundrShiny, foundrHarmony\n+ FounderCalciumStudy / FounderDietStudy)"]
   end
 
   STORAGE -.->|"metadata & schemas only (no raw data)"| ALD
@@ -113,7 +113,7 @@ flowchart TB
 | [AttieLab-QTL-Viewer](https://github.com/AttieLab-Systems-Genetics/AttieLab-QTL-Viewer) | `AttieLab-Systems-Genetics` | `main` | QTL Viewer web resource |
 | [Mouse-SNP-Wizard](https://github.com/AttieLab-Systems-Genetics/Mouse-SNP-Wizard) | `AttieLab-Systems-Genetics` | `main` | Mouse SNP query/viewer tool |
 | [qtl2shiny](https://github.com/AttieLab-Systems-Genetics/qtl2shiny) / [qtl2shinyApp](https://github.com/AttieLab-Systems-Genetics/qtl2shinyApp) | `AttieLab-Systems-Genetics` | `master` / `main` | R/qtl2 Shiny app and operational deployment |
-| [FounderTools](https://github.com/byandell-sysgen/FounderTools) | `byandell-sysgen` | `main` | **Companion metarepo** for the Founder study suite (`foundr`, `FounderData`, `foundrShiny`, `foundrHarmony`, `FounderCalciumStudy`, `FounderDietStudy`) |
+| [FounderTools](https://github.com/byandell-sysgen/FounderTools) | `byandell-sysgen` | `main` | **Companion metarepo** for the Founder study suite (`byandell/dataStore`, `foundr`, `foundrShiny`, `foundrHarmony`, `FounderCalciumStudy`, `FounderDietStudy`) |
 
 ---
 
